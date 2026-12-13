@@ -61,10 +61,10 @@ Get the complete game collection using one of the download options below.
 
 | Format | Download |
 |---|---|
-| **RAR** | [Download 300 Games Remastered (RAR)](https://drive.google.com/file/d/1io4VUbCXRDKLR8UpkjrbvF_MHIKbsTyS/view?usp=drive_link) |
+| **RAR** | [Download 300 Games Remastered (RAR)](https://drive.google.com/file/d/1tc60nl81Ac9tCQhdOroDzZ00AntaJEmf/view?usp=drive_link) |
 | **ZIP** | [Download 300 Games Remastered (ZIP)](https://drive.google.com/file/d/1OuGhIDZbjiTpEwDQhsbbVGBdm_buJ4fV/view?usp=drive_link) |
-
-## 🚀 Installation
+| **exe** | [Download 300 Games Remastered (ZIP)](https://drive.google.com/file/d/1emLCsOTkRmGMfa1HdmazKiZY-tOcaITd/view?usp=drive_link) |
+Installation
 
 1. Download the RAR or ZIP package.
 2. Extract the downloaded archive.
